@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #0a3d62, #1e6091);
+  padding: 30px 20px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.logo {
+  width: 90px;
+}
+
+.judul h1 {
+  margin: 0;
+  color: white;
+}
+
+.judul p {
+  margin-top: 6px;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+/* NAV */
+.nav {
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav a {
+  text-decoration: none;
+  color: #1e6091;
+  font-weight: bold;
+}
+
+/* SECTION */
+section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+section h2 {
+  color: #1e6091;
+}
+
+/* FOOTER */
+.footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
